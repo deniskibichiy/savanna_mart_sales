@@ -1,0 +1,25 @@
+product_code,product_name,category,list_price
+P001,Bread 400g,Bakery,60
+P002,Fresh Milk 500ml,Dairy,65
+P003,Tea Leaves 250g,Beverages,120
+P004,Sugar 1kg,Grocery,165
+P005,Maize Flour 2kg,Grocery,150
+P006,Cooking Oil 1L,Grocery,320
+P007,Soap Bar,Household,70
+P008,Toothpaste 100ml,Personal Care,180
+P009,Rice 2kg,Grocery,360
+P010,Eggs Tray,Dairy,450
+P011,Soda 500ml,Beverages,60
+P012,Mineral Water 1L,Beverages,70
+P013,Tomatoes 1kg,Fresh Produce,100
+P014,Onions 1kg,Fresh Produce,90
+P015,Wheat Flour 2kg,Grocery,190
+P016,Butter 250g,Dairy,280
+P017,Yoghurt 500ml,Dairy,110
+P018,Biscuits Pack,Bakery,50
+P019,Detergent 1kg,Household,250
+P020,Tissue Paper 4pk,Household,200
+P021,Shampoo 200ml,Personal Care,300
+P022,Salt 500g,Grocery,40
+P023,Beans 1kg,Grocery,210
+P024,Juice 1L,Beverages,150

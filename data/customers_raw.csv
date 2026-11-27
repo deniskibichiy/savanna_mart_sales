@@ -1,0 +1,413 @@
+customer_id,name,phone,county,signup_date,tier
+C0001,Kamau Githinji,0711088248,Mombasa,2024-09-17,Silver
+C0002,Barasa Omondi,0737173464,kisumu,2024-04-01,Bronze
+C0003,Wairimu Cheruiyot,0756399900,Murang'a,2025-04-17,Bronze
+C0004,Kamau Onyango,0792659769,Nakuru,2025-01-14,Silver
+C0005,Njeri Ochieng,0776440345,KIAMBU,2024-10-25,Bronze
+C0006,Chebet Nduta,0780316462,mombasa,2024-08-23,Bronze
+C0007,Akinyi Githinji,0759041152,NAIROBI,2024-04-01,Bronze
+C0008,Akinyi Githinji,0719952956,Nairobi City,2025-07-07,Silver
+C0009,Chebet Ochieng,0745183382,Mombasa,2025-01-23,Silver
+C0010,Wambui Omondi,0799733118,Kisumu,2024-07-10,Bronze
+C0011,Chebet Kariuki,0713975390,Kisumu,2024-09-05,Bronze
+C0012,Otieno Maina,0789128001,Kiambu,2025-03-11,Bronze
+C0013,Karanja Waweru,0771604609,Mombasa,2025-03-07,Bronze
+C0014,Wairimu Cheruiyot,0735551759,mombasa,2024-10-03,Bronze
+C0015,Chebet Omondi,0780018980,Kiambu,2024-06-30,Bronze
+C0016,Kiprop Njoroge,0785320691,Kiambu,2025-01-30,Silver
+C0017,Kamau Mutiso,0713889718,KIAMBU,2025-01-29,Bronze
+C0018,Kimani Mwangi,0719577757,Murang'a,2024-12-25,Bronze
+C0019,Kimani Cheruiyot,0769917464,Nairobi City,2024-02-13,Bronze
+C0020,Mwangi Waweru,0799919424,Kisumu,2024-10-10,Silver
+C0021,Otieno Githinji,0712156988,Nairobi,2025-01-03,Silver
+C0022,Akinyi Kariuki,0769911625,Kisumu,2025-07-24,Bronze
+C0023,Kamau Nduta,0722287210,NAIROBI,2024-11-11,Silver
+C0024,Wairimu Maina,0768511250,Muranga,2024-07-24,Bronze
+C0025,Barasa Githinji,0766098337,KIAMBU,2024-11-29,Bronze
+C0026,Karanja Kamau,0718139665,Nairobi City,2024-04-16,Gold
+C0027,Odhiambo Kiplagat,0771265528,Murang'a,2024-02-24,Bronze
+C0028,Kiprop Mwangi,0790733004,Nakuru,2025-02-10,Bronze
+C0029,Chebet Kamau,0787709928,Muranga,2025-08-14,Bronze
+C0030,Akinyi Onyango,0712609955,Kiambu,2025-05-22,Bronze
+C0031,Nyambura Githinji,0732132489,NAIROBI,2024-12-16,Silver
+C0032,Odhiambo Nduta,0731674524,KIAMBU,2024-01-25,Bronze
+C0033,Wairimu Wekesa,0750796309,Kiambu,2025-08-15,Bronze
+C0034,Nyambura Kariuki,0722871968,Mombasa,2024-09-26,Bronze
+C0035,Kamau Kiplagat,0786891196,Mombasa,2024-06-22,Bronze
+C0036,Karanja Kamau,0779909113,Muranga,2025-06-19,Bronze
+C0037,Kiprop Ochieng,0782751477,NAKURU,2025-03-23,Bronze
+C0038,Barasa Kiplagat,0727838380,Mombasa,2025-03-25,Silver
+C0039,Atieno Njoroge,0711311532,Muranga,2024-06-15,Bronze
+C0040,Mutua Onyango,0791957439,Kiambu,2025-08-18,Bronze
+C0041,Nyambura Omondi,0736001756,KIAMBU,2024-09-28,Bronze
+C0042,Otieno Cheruiyot,0769064212,Mombasa,2024-11-14,Bronze
+C0043,Naliaka Onyango,0791849287,Nakuru,2025-03-26,Bronze
+C0044,Kamau Wekesa,0713254643,KIAMBU,2025-01-30,Silver
+C0045,Karanja Cheruiyot,0710492603,Nairobi,2024-04-13,Bronze
+C0046,Wairimu Cheruiyot,0710488685,Mombasa,2024-06-30,Silver
+C0047,Wambui Kariuki,0724069316,kiambu ,2024-08-04,Gold
+C0048,Kimani Wekesa,0714649212,NAIROBI,2025-07-22,Bronze
+C0049,Njeri Onyango,0783798275,Nakuru,2025-03-04,Bronze
+C0050,Naliaka Kamau,0764533265,Mombasa,2024-08-07,Bronze
+C0051,Wambui Kamau,0798204206,kiambu ,2025-03-16,Silver
+C0052,Wambui Mwangi,0782133362,NAKURU,2025-03-19,Bronze
+C0053,Karanja Githinji,0796686910,Kiambu,2024-08-24,Silver
+C0054,Karanja Waweru,0731469753,NAKURU,2024-08-29,Silver
+C0055,Kiprop Onyango,0735901963,Kiambu,2025-06-20,Silver
+C0056,Mwangi Githinji,0732039450,Nairobi,2024-12-03,Bronze
+C0057,Mutua Omondi,0715150874,Nairobi City,2024-03-30,Gold
+C0058,Chebet Mutiso,0770221710,KIAMBU,2025-03-07,Bronze
+C0059,Wanjiku Kamau,0797137658,NAKURU,2024-12-19,Bronze
+C0060,Njeri Ochieng,0793501587,KIAMBU,2024-11-01,Bronze
+C0061,Wairimu Onyango,0720820751,kiambu ,2025-03-11,Gold
+C0062,Barasa Kiplagat,0779489755,KIAMBU,2025-06-28,Bronze
+C0063,Kimani Mutiso,0786151510,mombasa,2024-07-17,Silver
+C0064,Kamau Githinji,0772830869,Murang'a,2024-09-08,Bronze
+C0065,Mutua Waweru,0783781972,Kisumu,2024-04-23,Gold
+C0066,Mutua Mutiso,0785418218,kiambu ,2025-01-23,Bronze
+C0067,Kamau Mutiso,0750189516,NAIROBI,2024-08-29,Bronze
+C0068,Karanja Wekesa,0713613616,kiambu ,2024-07-24,Gold
+C0069,Naliaka Mwangi,0751057492,Nairobi,2025-02-21,Bronze
+C0070,Atieno Omondi,0728160389,Kisumu,2024-09-01,Bronze
+C0071,Ouma Njoroge,0772763657,mombasa,2024-10-05,Bronze
+C0072,Mwangi Omondi,0755407788,Nairobi City,2024-09-21,Bronze
+C0073,Ouma Cheruiyot,0758585482,Nairobi,2024-06-04,Bronze
+C0074,Wanjiku Njoroge,0777066930,NAKURU,2024-03-16,Bronze
+C0075,Wambui Mwangi,0759344098,NAIROBI,2025-05-11,Bronze
+C0076,Kimani Wekesa,0766701065,Kiambu,2024-02-25,Silver
+C0077,Nyambura Wekesa,0717742202,NAIROBI,2024-07-13,Bronze
+C0078,Wairimu Waweru,0786601798,kiambu ,2025-02-04,Bronze
+C0079,Achieng Mutiso,0750390268,KIAMBU,2024-03-19,Bronze
+C0080,Chebet Githinji,0723969169,KIAMBU,2025-01-28,Bronze
+C0081,Ouma Waweru,0783199562,Nairobi,2025-03-15,Silver
+C0082,Wairimu Omondi,0776115897,mombasa,2025-02-01,Gold
+C0083,Wairimu Cheruiyot,0714772334,kiambu ,2024-07-02,Gold
+C0084,Atieno Kamau,0727373733,NAIROBI,2024-01-12,Bronze
+C0085,Atieno Mwangi,0711417449,kisumu,2025-06-16,Bronze
+C0086,Achieng Ochieng,0734368287,Murang'a,2024-07-14,Bronze
+C0087,Karanja Onyango,0718998233,Nairobi City,2025-04-28,Bronze
+C0088,Barasa Omondi,0773891422,KIAMBU,2024-04-28,Bronze
+C0089,Akinyi Kamau,0757029781,NAKURU,2024-04-07,Silver
+C0090,Nyambura Kiplagat,0798218429,KIAMBU,2025-04-11,Bronze
+C0091,Nyambura Kamau,0777448165,KIAMBU,2025-07-17,Bronze
+C0092,Kiprop Onyango,0765038923,Nakuru,2025-05-31,Bronze
+C0093,Kiprop Omondi,0755838201,NAIROBI,2025-03-26,Bronze
+C0094,Otieno Kariuki,0714905028,Mombasa,2024-05-28,Bronze
+C0095,Njeri Wekesa,0716318110,Nairobi,2025-07-01,Bronze
+C0096,Barasa Waweru,0765467806,mombasa,2025-02-04,Silver
+C0097,Naliaka Kariuki,0710394126,Kiambu,2024-04-13,Bronze
+C0098,Ouma Ochieng,0713811549,Kiambu,2024-03-18,Bronze
+C0099,Atieno Ochieng,0729722216,Kiambu,2025-06-06,Bronze
+C0100,Atieno Nduta,0789573113,KIAMBU,2024-06-14,Silver
+C0101,Odhiambo Maina,0751303711,Nakuru,2025-04-04,Bronze
+C0102,Kiprop Onyango,0773862044,kiambu ,2024-03-24,Silver
+C0103,Kiprop Njoroge,0747040602,Nairobi City,2024-06-17,Gold
+C0104,Karanja Nduta,0725581505,Murang'a,2024-06-19,Bronze
+C0105,Mwangi Githinji,0743404086,Murang'a,2024-06-17,Silver
+C0106,Mwangi Onyango,0718254890,Nairobi City,2025-02-08,Bronze
+C0107,Karanja Omondi,0779322781,Nairobi,2025-07-02,Gold
+C0108,Akinyi Wekesa,0726517990,kisumu,2025-06-30,Bronze
+C0109,Kamau Ochieng,0743873914,Mombasa,2025-03-20,Gold
+C0110,Wairimu Maina,0798202445,Muranga,2024-05-01,Bronze
+C0111,Achieng Omondi,0763276691,Nakuru,2025-07-30,Bronze
+C0112,Akinyi Njoroge,0751270457,Murang'a,2024-11-21,Bronze
+C0113,Akinyi Wekesa,0758871148,Kiambu,2024-11-23,Silver
+C0114,Wambui Mutiso,0780567284,Nairobi,2025-02-24,Bronze
+C0115,Chebet Kamau,0732903359,kiambu ,2025-04-06,Bronze
+C0116,Kiprop Cheruiyot,0767276750,mombasa,2025-07-25,Silver
+C0117,Wanjiku Githinji,0788542235,kisumu,2024-12-15,Silver
+C0118,Kiprop Onyango,0761517182,Nairobi,2025-01-01,Bronze
+C0119,Barasa Omondi,0750188603,NAIROBI,2025-03-23,Bronze
+C0120,Atieno Waweru,0723061722,KIAMBU,2024-06-02,Bronze
+C0121,Achieng Mutiso,0732346056,Kisumu,2024-07-03,Silver
+C0122,Kamau Waweru,0795142199,Kiambu,2025-01-10,Bronze
+C0123,Naliaka Ochieng,0758713395,KIAMBU,2024-02-08,Silver
+C0124,Karanja Omondi,0737120836,KIAMBU,2024-07-11,Bronze
+C0125,Karanja Mwangi,0747653149,Kiambu,2025-03-06,Bronze
+C0126,Otieno Kiplagat,0762021548,NAIROBI,2025-08-08,Bronze
+C0127,Otieno Wekesa,0758379242,NAIROBI,2024-11-07,Bronze
+C0128,Barasa Kamau,0772979834,KIAMBU,2024-08-27,Silver
+C0129,Barasa Ochieng,0733174337,kiambu ,2024-09-21,Bronze
+C0130,Otieno Mutiso,0768430983,kiambu ,2025-02-15,Bronze
+C0131,Karanja Kamau,0749840946,NAIROBI,2024-11-22,Gold
+C0132,Mwangi Maina,0794653495,Kiambu,2024-01-14,Gold
+C0133,Ouma Mutiso,0724213050,mombasa,2024-11-19,Silver
+C0134,Wairimu Kariuki,0723359508,KIAMBU,2024-08-28,Bronze
+C0135,Naliaka Mutiso,0751549261,kiambu ,2025-02-24,Bronze
+C0136,Mwangi Mwangi,0755751745,NAIROBI,2025-06-09,Silver
+C0137,Otieno Nduta,0772178767,Nairobi,2025-07-31,Bronze
+C0138,Wairimu Kiplagat,0746363094,KIAMBU,2025-01-01,Bronze
+C0139,Kiprop Githinji,0792234429,Kiambu,2024-08-05,Silver
+C0140,Kamau Ochieng,0752675185,Nakuru,2024-09-23,Bronze
+C0141,Mwangi Kiplagat,0721640276,KIAMBU,2024-04-15,Bronze
+C0142,Barasa Kiplagat,0720729577,NAIROBI,2025-07-15,Gold
+C0143,Wairimu Nduta,0797606525,NAIROBI,2025-05-23,Silver
+C0144,Otieno Mutiso,0722068514,KIAMBU,2025-05-27,Bronze
+C0145,Chebet Kiplagat,0795306605,Nairobi,2024-07-15,Bronze
+C0146,Wambui Wekesa,0735026798,Muranga,2024-07-12,Bronze
+C0147,Ouma Wekesa,0718406830,murang'a,2025-05-28,Bronze
+C0148,Chebet Kiplagat,0737423414,kiambu ,2024-11-22,Silver
+C0149,Wambui Omondi,0765322822,Kiambu,2025-02-26,Silver
+C0150,Mwangi Mwangi,0748511288,Kiambu,2024-10-20,Bronze
+C0151,Odhiambo Cheruiyot,0780702234,NAIROBI,2024-09-22,Bronze
+C0152,Wanjiku Maina,0764988878,Mombasa,2025-01-14,Silver
+C0153,Chebet Kamau,0746070555,Kiambu,2025-05-02,Bronze
+C0154,Atieno Mutiso,0767116619,Kiambu,2024-07-19,Bronze
+C0155,Atieno Ochieng,0797431634,Nakuru,2025-04-30,Bronze
+C0156,Barasa Onyango,0747062980,KIAMBU,2024-05-26,Silver
+C0157,Achieng Wekesa,0723809932,Nairobi City,2024-08-29,Bronze
+C0158,Njeri Waweru,0746790479,Mombasa,2025-07-01,Silver
+C0159,Akinyi Onyango,0785610343,kiambu ,2025-07-26,Bronze
+C0160,Nyambura Githinji,0729586567,kiambu ,2025-07-08,Silver
+C0161,Atieno Ochieng,0795422841,KIAMBU,2024-07-08,Bronze
+C0162,Naliaka Maina,0762947561,Nakuru,2025-05-20,Bronze
+C0163,Ouma Njoroge,0764141599,KIAMBU,2025-07-15,Bronze
+C0164,Njeri Mwangi,0738533681,kiambu ,2025-08-09,Bronze
+C0165,Achieng Mutiso,0792841137,KIAMBU,2024-01-13,Bronze
+C0166,Chebet Kariuki,0713245385,Kiambu,2025-03-22,Bronze
+C0167,Atieno Cheruiyot,0736880417,mombasa,2025-08-21,Bronze
+C0168,Kiprop Cheruiyot,0747656003,KIAMBU,2025-04-03,Bronze
+C0169,Ouma Wekesa,0752954787,Nairobi City,2024-05-19,Gold
+C0170,Njeri Nduta,0752671940,Nairobi City,2025-04-02,Bronze
+C0171,Naliaka Wekesa,0723313200,Murang'a,2024-03-04,Silver
+C0172,Naliaka Kiplagat,0730303357,kiambu ,2024-10-15,Gold
+C0173,Nyambura Njoroge,0718571790,Nakuru,2025-01-10,Bronze
+C0174,Ouma Nduta,0761521213,Mombasa,2024-09-30,Silver
+C0175,Otieno Kamau,0741578183,KIAMBU,2025-02-23,Silver
+C0176,Chebet Mwangi,0760919470,Muranga,2024-05-24,Silver
+C0177,Mwangi Omondi,0763074291,Nakuru,2024-12-29,Bronze
+C0178,Ouma Nduta,0773180195,kiambu ,2025-01-21,Bronze
+C0179,Otieno Maina,0759233198,Nakuru,2025-01-15,Bronze
+C0180,Kamau Githinji,0768315362,Nairobi City,2024-06-22,Bronze
+C0181,Wambui Maina,0762843508,Mombasa,2024-07-02,Gold
+C0182,Njeri Maina,0768718974,Kisumu,2024-06-03,Gold
+C0183,Achieng Kiplagat,0765497952,Nairobi,2024-10-04,Bronze
+C0184,Kiprop Wekesa,0738459273,murang'a,2024-12-17,Silver
+C0185,Wanjiku Githinji,0732165599,KIAMBU,2024-08-05,Bronze
+C0186,Atieno Waweru,0780868899,Muranga,2024-09-02,Gold
+C0187,Wairimu Kariuki,0740843176,mombasa,2024-06-20,Bronze
+C0188,Kimani Ochieng,0759422993,Kiambu,2024-05-11,Gold
+C0189,Akinyi Githinji,0727727576,Nairobi City,2025-01-29,Silver
+C0190,Odhiambo Njoroge,0748827637,KIAMBU,2025-05-04,Bronze
+C0191,Wanjiku Nduta,0757669731,KIAMBU,2024-06-23,Bronze
+C0192,Nyambura Njoroge,0766341122,Kiambu,2025-05-31,Silver
+C0193,Wanjiku Ochieng,0757373899,kiambu ,2024-12-08,Bronze
+C0194,Kamau Cheruiyot,0742459159,Kiambu,2024-04-10,Bronze
+C0195,Kimani Kamau,0796559415,kiambu ,2024-08-07,Gold
+C0196,Akinyi Kamau,0756146531,mombasa,2024-01-05,Bronze
+C0197,Odhiambo Mutiso,0782747035,Mombasa,2024-01-24,Bronze
+C0198,Akinyi Maina,0776303511,Mombasa,2024-07-20,Bronze
+C0199,Wanjiku Kamau,0760248547,Kiambu,2024-09-29,Bronze
+C0200,Mwangi Wekesa,0789776258,NAKURU,2025-04-23,Gold
+C0201,Ouma Githinji,0721544112,NAIROBI,2024-03-21,Bronze
+C0202,Atieno Nduta,0792895146,kiambu ,2025-05-18,Bronze
+C0203,Kiprop Kiplagat,0786520341,Kiambu,2024-05-20,Bronze
+C0204,Wairimu Kamau,0755326962,mombasa,2024-03-23,Gold
+C0205,Nyambura Mwangi,0776005275,Kiambu,2025-02-23,Bronze
+C0206,Otieno Njoroge,0756824759,NAIROBI,2025-04-09,Silver
+C0207,Mwangi Ochieng,0734188802,Kisumu,2024-12-28,Silver
+C0208,Wanjiku Onyango,0781988336,kiambu ,2024-03-10,Silver
+C0209,Ouma Ochieng,0732132966,kiambu ,2024-03-10,Gold
+C0210,Mwangi Kiplagat,0738300561,kisumu,2024-08-22,Silver
+C0211,Nyambura Onyango,0756736243,Nairobi City,2024-09-27,Gold
+C0212,Karanja Mutiso,0785364411,KIAMBU,2025-08-22,Bronze
+C0213,Wairimu Kamau,0744553348,NAKURU,2024-06-20,Silver
+C0214,Kimani Cheruiyot,0754472747,Nakuru,2024-04-25,Bronze
+C0215,Wanjiku Onyango,0713749878,Nairobi,2025-07-21,Bronze
+C0216,Kamau Githinji,0720427105,mombasa,2024-04-02,Silver
+C0217,Wambui Ochieng,0715035258,kiambu ,2024-01-16,Gold
+C0218,Wairimu Ochieng,0716485323,KIAMBU,2024-09-10,Silver
+C0219,Mutua Maina,0788166846,NAIROBI,2024-08-28,Bronze
+C0220,Kamau Kariuki,0785779388,Kiambu,2025-01-06,Bronze
+C0221,Ouma Wekesa,0783969766,Mombasa,2025-06-10,Bronze
+C0222,Achieng Kiplagat,0715001112,Muranga,2025-07-13,Bronze
+C0223,Chebet Waweru,0716988041,KIAMBU,2024-06-22,Bronze
+C0224,Atieno Nduta,0735255028,Nairobi,2025-08-11,Bronze
+C0225,Chebet Wekesa,0760876558,Kiambu,2025-01-14,Bronze
+C0226,Ouma Maina,0740071703,NAKURU,2024-02-11,Silver
+C0227,Kiprop Mwangi,0753880408,KIAMBU,2025-07-17,Bronze
+C0228,Mutua Mutiso,0725569499,Mombasa,2024-03-23,Gold
+C0229,Achieng Waweru,0775770020,Nairobi,2024-12-19,Silver
+C0230,Wambui Ochieng,0738250402,Nairobi,2025-04-19,Bronze
+C0231,Akinyi Kamau,0715988673,mombasa,2024-05-29,Bronze
+C0232,Akinyi Omondi,0776842330,Mombasa,2024-06-11,Bronze
+C0233,Wanjiku Nduta,0791250954,NAIROBI,2024-10-12,Gold
+C0234,Otieno Mutiso,0711321455,Murang'a,2025-06-14,Bronze
+C0235,Otieno Maina,0749300573,Kisumu,2024-05-14,Bronze
+C0236,Akinyi Cheruiyot,0784445607,Nairobi,2025-02-02,Gold
+C0237,Wairimu Kiplagat,0773554832,NAIROBI,2024-09-28,Gold
+C0238,Naliaka Githinji,0787089321,Kiambu,2024-03-08,Bronze
+C0239,Wambui Mwangi,0747368902,Muranga,2025-03-02,Bronze
+C0240,Barasa Ochieng,0743503541,Nairobi,2025-05-14,Bronze
+C0241,Mwangi Cheruiyot,0773825834,Nairobi,2024-12-11,Bronze
+C0242,Mwangi Githinji,0723825160,Kiambu,2024-04-15,Bronze
+C0243,Kiprop Njoroge,0731547918,NAKURU,2024-04-03,Bronze
+C0244,Atieno Kiplagat,0764075636,Nairobi City,2024-09-11,Gold
+C0245,Karanja Waweru,0770160914,Mombasa,2024-10-30,Bronze
+C0246,Nyambura Maina,0720770529,KIAMBU,2024-11-27,Silver
+C0247,Karanja Waweru,0755747917,kisumu,2024-05-26,Bronze
+C0248,Mwangi Omondi,0742842742,KIAMBU,2024-10-27,Silver
+C0249,Achieng Kariuki,0755157011,KIAMBU,2024-06-26,Silver
+C0250,Nyambura Omondi,0796258625,Nakuru,2025-02-15,Silver
+C0251,Achieng Waweru,0716894944,Nakuru,2025-04-22,Gold
+C0252,Ouma Maina,0799591801,Kiambu,2025-01-26,Bronze
+C0253,Mwangi Omondi,0750462082,Nairobi City,2024-01-01,Bronze
+C0254,Chebet Njoroge,0779489439,Mombasa,2025-08-18,Bronze
+C0255,Mwangi Njoroge,0748202355,Nakuru,2024-01-15,Bronze
+C0256,Ouma Githinji,0737986535,Nairobi,2025-08-22,Gold
+C0257,Wambui Cheruiyot,0779353975,Nairobi,2024-01-20,Bronze
+C0258,Ouma Ochieng,0771889853,mombasa,2024-11-05,Silver
+C0259,Kimani Mwangi,0722965218,mombasa,2024-03-04,Bronze
+C0260,Kiprop Mutiso,0773486572,murang'a,2024-02-27,Bronze
+C0261,Odhiambo Kamau,0777776963,Nairobi City,2025-02-14,Bronze
+C0262,Otieno Cheruiyot,0744905752,kiambu ,2025-03-12,Silver
+C0263,Atieno Wekesa,0793308456,Nakuru,2024-03-11,Silver
+C0264,Nyambura Kamau,0767679976,NAKURU,2025-08-08,Bronze
+C0265,Nyambura Maina,0740026552,murang'a,2024-07-11,Bronze
+C0266,Mutua Kamau,0710965488,KIAMBU,2024-07-09,Silver
+C0267,Otieno Wekesa,0770746434,kiambu ,2024-06-27,Bronze
+C0268,Mutua Kamau,0728815189,Mombasa,2024-10-03,Gold
+C0269,Kiprop Ochieng,0778087384,Kiambu,2024-04-16,Bronze
+C0270,Chebet Mwangi,0757257946,kisumu,2024-09-11,Bronze
+C0271,Akinyi Mwangi,0752005392,Nairobi,2024-05-05,Bronze
+C0272,Otieno Kamau,0724737617,mombasa,2024-01-31,Bronze
+C0273,Wambui Mwangi,0774035474,NAKURU,2024-08-09,Bronze
+C0274,Wairimu Mutiso,0724931617,NAIROBI,2025-02-07,Bronze
+C0275,Chebet Onyango,0747597834,KIAMBU,2025-04-02,Gold
+C0276,Wambui Kariuki,0785267385,mombasa,2024-07-31,Bronze
+C0277,Wambui Wekesa,0792832925,Nairobi,2024-07-13,Bronze
+C0278,Ouma Kiplagat,0799021969,Nairobi City,2025-04-17,Bronze
+C0279,Akinyi Maina,0796221076,Mombasa,2025-02-12,Bronze
+C0280,Karanja Cheruiyot,0760037247,NAKURU,2025-05-14,Bronze
+C0281,Chebet Mwangi,0728043248,NAIROBI,2025-06-27,Bronze
+C0282,Kiprop Kamau,0785516274,kiambu ,2025-05-07,Silver
+C0283,Kimani Njoroge,0782146746,NAIROBI,2025-07-15,Bronze
+C0284,Njeri Njoroge,0799128948,Nairobi,2024-09-06,Gold
+C0285,Naliaka Mutiso,0768585309,Kiambu,2024-08-24,Bronze
+C0286,Nyambura Omondi,0722743629,kiambu ,2024-07-11,Silver
+C0287,Mwangi Mwangi,0755261197,Mombasa,2024-05-21,Bronze
+C0288,Wanjiku Kariuki,0750342104,Kiambu,2025-03-25,Bronze
+C0289,Nyambura Kiplagat,0785865251,kisumu,2025-03-04,Silver
+C0290,Kimani Ochieng,0745331544,kiambu ,2025-04-25,Silver
+C0291,Kamau Cheruiyot,0739573343,KIAMBU,2024-04-10,Silver
+C0292,Achieng Mwangi,0717204435,murang'a,2024-10-21,Bronze
+C0293,Wairimu Maina,0785191088,Nakuru,2024-05-13,Silver
+C0294,Barasa Ochieng,0777979714,Kiambu,2025-06-19,Silver
+C0295,Wambui Cheruiyot,0713710493,Kiambu,2024-06-09,Silver
+C0296,Wambui Maina,0749040112,KIAMBU,2024-03-27,Bronze
+C0297,Njeri Nduta,0753174631,Nairobi,2024-12-07,Silver
+C0298,Atieno Cheruiyot,0752239423,Nairobi,2025-06-11,Silver
+C0299,Mutua Githinji,0792703809,kiambu ,2025-07-03,Gold
+C0300,Naliaka Waweru,0723560567,kiambu ,2024-02-27,Bronze
+C0301,Naliaka Githinji,0737571004,NAIROBI,2024-07-14,Bronze
+C0302,Akinyi Kamau,0726283398,kisumu,2024-04-02,Silver
+C0303,Wambui Mutiso,0731967611,mombasa,2024-07-03,Bronze
+C0304,Atieno Kiplagat,0791639325,Nairobi City,2024-11-16,Silver
+C0305,Ouma Cheruiyot,0794664990,KIAMBU,2024-06-17,Bronze
+C0306,Wambui Omondi,0714018417,kiambu ,2024-02-10,Bronze
+C0307,Karanja Kariuki,0766888266,KIAMBU,2024-11-02,Silver
+C0308,Barasa Waweru,0730956705,Murang'a,2024-02-01,Bronze
+C0309,Njeri Njoroge,0727330496,NAKURU,2024-05-16,Bronze
+C0310,Kamau Kamau,0736285339,Nakuru,2024-01-01,Silver
+C0311,Wairimu Kiplagat,0727494831,kisumu,2024-02-22,Silver
+C0312,Otieno Omondi,0754117778,Kisumu,2024-09-18,Silver
+C0313,Naliaka Njoroge,0799604955,kisumu,2025-05-25,Bronze
+C0314,Atieno Kariuki,0762780064,Kiambu,2025-04-09,Bronze
+C0315,Chebet Kariuki,0775091879,KIAMBU,2024-02-29,Gold
+C0316,Akinyi Wekesa,0754396097,KIAMBU,2024-01-21,Bronze
+C0317,Wairimu Kariuki,0711251654,Nairobi City,2024-07-21,Bronze
+C0318,Otieno Onyango,0717570380,Kiambu,2025-01-26,Bronze
+C0319,Njeri Wekesa,0734198533,murang'a,2025-03-24,Bronze
+C0320,Karanja Nduta,0731930070,Mombasa,2025-05-08,Silver
+C0321,Barasa Maina,0785652151,NAIROBI,2024-07-24,Silver
+C0322,Kimani Kiplagat,0785922953,KIAMBU,2024-04-10,Silver
+C0323,Karanja Wekesa,0786870923,Kiambu,2024-01-16,Bronze
+C0324,Kiprop Mutiso,0767382982,kiambu ,2024-03-29,Bronze
+C0325,Ouma Cheruiyot,0760055583,Nakuru,2024-02-09,Bronze
+C0326,Kiprop Waweru,0768423413,Nairobi,2025-05-31,Bronze
+C0327,Njeri Cheruiyot,0746612619,mombasa,2024-06-10,Bronze
+C0328,Mutua Kiplagat,0770318292,kiambu ,2025-05-08,Bronze
+C0329,Karanja Waweru,0781499846,NAIROBI,2024-11-27,Bronze
+C0330,Kamau Wekesa,0778661270,Nairobi City,2024-11-19,Bronze
+C0331,Otieno Githinji,0765244729,murang'a,2024-09-29,Silver
+C0332,Wanjiku Njoroge,0715229763,Murang'a,2025-05-06,Bronze
+C0333,Mutua Onyango,0775245448,kiambu ,2024-01-27,Bronze
+C0334,Chebet Cheruiyot,0742994754,NAKURU,2024-02-25,Silver
+C0335,Nyambura Ochieng,0776930055,Kiambu,2024-09-11,Silver
+C0336,Ouma Waweru,0758557468,Nakuru,2024-08-24,Silver
+C0337,Naliaka Ochieng,0789306719,KIAMBU,2024-11-23,Bronze
+C0338,Naliaka Onyango,0740461083,Kiambu,2025-03-18,Silver
+C0339,Mutua Ochieng,0786003097,Muranga,2024-12-18,Bronze
+C0340,Chebet Nduta,0739799631,KIAMBU,2024-06-03,Bronze
+C0341,Akinyi Kamau,0753431525,Nairobi,2024-07-15,Bronze
+C0342,Ouma Nduta,0757821322,Nairobi,2025-03-27,Bronze
+C0343,Otieno Cheruiyot,0779176482,kiambu ,2024-04-30,Bronze
+C0344,Wairimu Mutiso,0772024145,Mombasa,2024-10-29,Bronze
+C0345,Wairimu Githinji,0786681395,NAKURU,2024-11-19,Silver
+C0346,Ouma Githinji,0743288100,NAKURU,2025-03-26,Bronze
+C0347,Nyambura Nduta,0755431232,KIAMBU,2025-03-04,Bronze
+C0348,Kamau Njoroge,0748777828,Nairobi City,2024-10-05,Bronze
+C0349,Akinyi Mutiso,0791859701,KIAMBU,2024-07-04,Bronze
+C0350,Kamau Ochieng,0737448252,kiambu ,2024-08-08,Bronze
+C0351,Chebet Waweru,0762841154,kiambu ,2024-09-03,Bronze
+C0352,Otieno Kamau,0720814952,Nakuru,2024-05-11,Bronze
+C0353,Achieng Mutiso,0786524686,NAKURU,2025-01-10,Silver
+C0354,Wanjiku Mutiso,0744579615,murang'a,2024-05-05,Gold
+C0355,Kiprop Omondi,0740653171,Nairobi,2025-01-24,Bronze
+C0356,Barasa Kiplagat,0762462548,NAIROBI,2025-03-26,Silver
+C0357,Akinyi Githinji,0754893525,Nairobi City,2025-07-31,Silver
+C0358,Nyambura Githinji,0786317867,NAIROBI,2024-03-12,Gold
+C0359,Chebet Kiplagat,0757826993,Nairobi City,2025-03-31,Silver
+C0360,Njeri Mutiso,0756529519,kiambu ,2024-02-21,Silver
+C0361,Achieng Maina,0719448174,Kiambu,2024-07-21,Gold
+C0362,Wambui Ochieng,0711974433,Kisumu,2024-04-15,Silver
+C0363,Karanja Ochieng,0745869725,NAIROBI,2024-04-07,Bronze
+C0364,Akinyi Ochieng,0799838541,kisumu,2024-04-15,Bronze
+C0365,Kiprop Waweru,0792560389,KIAMBU,2024-01-27,Bronze
+C0366,Akinyi Omondi,0766608172,Nairobi,2025-05-08,Bronze
+C0367,Nyambura Githinji,0766774900,Kiambu,2024-02-06,Bronze
+C0368,Njeri Onyango,0725975592,kiambu ,2024-08-27,Bronze
+C0369,Akinyi Kariuki,0710769205,Kiambu,2025-02-23,Bronze
+C0370,Akinyi Maina,0740497006,KIAMBU,2025-08-17,Bronze
+C0371,Wambui Githinji,0738482132,Nakuru,2025-05-27,Silver
+C0372,Naliaka Wekesa,0727244270,Kiambu,2024-03-23,Bronze
+C0373,Karanja Kariuki,0733325031,Mombasa,2025-08-15,Bronze
+C0374,Chebet Wekesa,0712234081,NAIROBI,2025-01-27,Silver
+C0375,Atieno Kamau,0764716416,NAIROBI,2024-04-17,Silver
+C0376,Ouma Kamau,0793471440,Nairobi,2024-09-26,Gold
+C0377,Kamau Nduta,0772171995,KIAMBU,2025-07-04,Silver
+C0378,Mutua Omondi,0750338659,kisumu,2024-08-23,Silver
+C0379,Akinyi Kariuki,0747824135,Muranga,2024-04-20,Bronze
+C0380,Achieng Onyango,0737678156,mombasa,2025-06-09,Bronze
+C0381,Otieno Mutiso,0722816547,Nairobi,2025-07-25,Bronze
+C0382,Nyambura Nduta,0763862946,Kiambu,2025-08-08,Silver
+C0383,Odhiambo Githinji,0760987158,Nakuru,2025-07-27,Gold
+C0384,Naliaka Kiplagat,0710658301,KIAMBU,2025-06-07,Bronze
+C0385,Achieng Kariuki,0747396936,Kiambu,2024-09-29,Bronze
+C0386,Barasa Nduta,0735021989,kiambu ,2024-04-25,Bronze
+C0387,Wanjiku Onyango,0725325355,Murang'a,2025-01-05,Bronze
+C0388,Wambui Nduta,0773273011,Mombasa,2024-05-12,Bronze
+C0389,Wairimu Ochieng,0757324353,Muranga,2024-10-10,Bronze
+C0390,Mwangi Cheruiyot,0767039278,Muranga,2025-01-28,Gold
+C0391,Kimani Waweru,0774213346,Kiambu,2025-07-21,Bronze
+C0392,Achieng Ochieng,0798362534,Nakuru,2024-06-22,Silver
+C0393,Kiprop Mutiso,0782248637,Nairobi,2024-05-31,Silver
+C0394,Wanjiku Onyango,0765832193,mombasa,2025-03-16,Bronze
+C0395,Chebet Mwangi,0789111939,KIAMBU,2024-01-04,Bronze
+C0396,Kamau Omondi,0752975528,Kisumu,2024-12-05,Silver
+C0397,Akinyi Cheruiyot,0798628992,KIAMBU,2025-03-23,Bronze
+C0398,Wairimu Wekesa,0778528929,kiambu ,2024-11-26,Gold
+C0399,Ouma Omondi,0768579500,Nairobi,2024-08-18,Bronze
+C0400,Atieno Omondi,0791299507,kiambu ,2025-05-12,Silver
+C0401,KAMAU NDUTA,0772171995,KIAMBU,2025-08-03,Silver
+C0402,KAMAU MUTISO,0713889718,KIAMBU,2025-02-28,Bronze
+C0403,AKINYI OMONDI,0766608172,Nairobi,2025-06-07,Bronze
+C0404,WAIRIMU CHERUIYOT,0714772334,kiambu ,2024-08-01,Gold
+C0405,AKINYI WEKESA,0726517990,kisumu,2025-07-30,Bronze
+C0406,WAIRIMU OCHIENG,0716485323,KIAMBU,2024-10-10,Silver
+C0407,AKINYI CHERUIYOT,0798628992,KIAMBU,2025-04-22,Bronze
+C0408,MUTUA OMONDI,0715150874,Nairobi City,2024-04-29,Gold
+C0409,ACHIENG WAWERU,0716894944,Nakuru,2025-05-22,Gold
+C0410,NYAMBURA OMONDI,0736001756,KIAMBU,2024-10-28,Bronze
+C0411,KIPROP WAWERU,0768423413,Nairobi,2025-06-30,Bronze
+C0412,AKINYI OMONDI,0776842330,Mombasa,2024-07-11,Bronze
