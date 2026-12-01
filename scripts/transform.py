@@ -2,6 +2,17 @@ from extract import extract_raw_data
 import numpy as np
 import pandas as pd
 
+COUNTY_MAP = {
+    'kiambu': 'Kiambu',
+    'nairobi': 'Nairobi',
+    'nairobi city': 'Nairobi',
+    'nairobi county': 'Nairobi',
+    'mombasa': 'Mombasa',
+    "murang'a": "Murang'a",
+    'muranga': "Murang'a",
+    'nakuru': 'Nakuru',
+    'kisumu': 'Kisumu',
+}
 
 def normalize_member_id(val) -> str:
   if pd.isna(val):
@@ -147,10 +158,68 @@ def transform_sales(raw) -> tuple[pd.DataFrame, pd.DataFrame, int]:
 
   return sales, rejects, dups
 
+def transform_customers(cust_raw: pd.DataFrame) -> pd.DataFrame:
+  """Standardise customer attributes and deduplicate by phone number."""
+  cust = cust_raw.copy()
+
+  # Standardise county names and fall back to title-cased string if unmapped
+  raw_county = cust['county'].fillna('').astype(str).str.strip().str.lower()
+  mapped_county = raw_county.map(COUNTY_MAP)
+  unmapped = raw_county[(raw_county != '') & (mapped_county.isna())].unique()
+  if len(unmapped) > 0:
+    print('Warning - unmapped counties found:', sorted(unmapped))
+
+  cust['county'] = mapped_county.fillna(
+      cust['county'].dropna().astype(str).str.strip().str.title()
+  )
+  cust['county'] = cust['county'].fillna('Unknown')
+
+  # Standardise names, IDs, phone numbers, and signup dates
+  cust['name'] = cust['name'].fillna('').astype(str).str.strip().str.title()
+  cust['customer_id'] = (
+      cust['customer_id'].fillna('').astype(str).str.strip().str.upper()
+  )
+  cust['signup_date'] = pd.to_datetime(cust['signup_date'], errors='coerce')
+
+  phone_clean = (
+      cust['phone']
+      .fillna('')
+      .astype(str)
+      .str.replace(r'[\s\-\(\)]', '', regex=True)
+      .str.strip()
+  )
+  cust['phone_clean'] = phone_clean.replace({'': pd.NA, 'nan': pd.NA, 'None': pd.NA})
+
+  # Sort deterministically before deduplicating
+  cust = cust.sort_values(['customer_id', 'signup_date'], na_position='last')
+  n0 = len(cust)
+
+  # Deduplicate rows that have a valid phone number; keep rows without phone numbers
+  has_phone = cust['phone_clean'].notna()
+  deduped_with_phone = cust[has_phone].drop_duplicates(
+      subset=['phone_clean'], keep='first'
+  )
+  rows_without_phone = cust[~has_phone]
+  cust = (
+      pd.concat([deduped_with_phone, rows_without_phone], ignore_index=True)
+      .sort_values('customer_id')
+      .reset_index(drop=True)
+  )
+
+  removed = n0 - len(cust)
+  print(f'Customers: {n0} raw -> {len(cust)} after removing {removed} duplicate people')
+  print('Counties after standardising:', sorted(cust['county'].unique()))
+
+  return cust
+
 
 if __name__ == '__main__':
   raw_data = extract_raw_data()
+
   clean_sales, rejected_sales, dup_count = transform_sales(raw_data)
+  clean_customers = transform_customers(raw_data.customers)
+
+
   print(f'Exact duplicates removed: {dup_count}')
   print('Rejected rows by reason:')
   if len(rejected_sales):
@@ -158,3 +227,4 @@ if __name__ == '__main__':
   else:
     print('None')
   print('Clean sales lines:', len(clean_sales))
+  print('Clean customers:', len(clean_customers))
