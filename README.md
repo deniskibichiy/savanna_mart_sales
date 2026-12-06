@@ -1,6 +1,6 @@
 
 # Savanna Mart Sales ETL & Warehouse
-
+![Savanna Mart Sales BI Dashboard](assets/home.png)
 ETL pipeline that extracts branch point-of-sale (POS) data and master tables for **Savanna Mart** (Thika, Nairobi CBD, and Mombasa), cleans and validates sales and customer records, and loads a star schema into PostgreSQL (`savanna_dw`).
 
 ## Project Structure
@@ -13,6 +13,7 @@ savanna_mart_sales/
 │   ├── pos_mombasa.csv
 │   ├── customers_raw.csv
 │   └── products.csv
+├── app.py
 ├── scripts/
 │   ├── extract.py
 │   ├── transform.py
@@ -99,4 +100,26 @@ When a customer's attribute changes over time (for example, `C0001` upgrading fr
 ```bash
 export DATABASE_URL="postgresql+psycopg2://postgres:your_password@localhost:5432/savanna_dw"
 python3 scripts/analyse.py
+```
+
+## Interactive BI Dashboard (`app.py`)
+![Savanna Mart Sales BI Dashboard](assets/dashboard_preview.png)
+A Streamlit application sits on top of the PostgreSQL (`savanna_dw`) star schema to provide interactive analytics:
+
+- **Filters & Cache Control:** Filter metrics dynamically by branch (`Thika`, `Nairobi CBD`, `Mombasa`), month (`October`–`December`), and customer segment (`Loyalty member` vs. `Walk-in / unknown`), with a manual cache refresh button.
+- **Executive KPI Strip:** Displays Total Sales (`KES`), Total Baskets, Average Basket (`KES`), and Units Sold for the active slice.
+- **OLAP Views:**
+  - **Roll-up:** Monthly revenue bar chart and summary table.
+  - **Cross-tab:** Category-by-month revenue pivot table (`KES`).
+  - **Drill-down:** Product-level units and revenue breakdown within a selected category.
+  - **Slice & Dice:** Branch-by-category revenue comparison.
+- **Customer & SCD Type 2 Views:** Compares loyalty vs. walk-in basket performance and displays historical version rows (`valid_from`, `valid_to`, `is_current`) for customers with tier upgrades.
+
+### Launching the Dashboard
+
+Ensure `DATABASE_URL` is exported in your active shell and `scripts/load.py` has populated `savanna_dw`:
+
+```bash
+export DATABASE_URL="postgresql+psycopg2://postgres:your_password@localhost:5432/savanna_dw"
+streamlit run app.py
 ```
