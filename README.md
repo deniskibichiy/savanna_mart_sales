@@ -79,3 +79,24 @@ python3 scripts/load.py
 psql "${DATABASE_URL/+psycopg2/}" -c "\dt"
 psql "${DATABASE_URL/+psycopg2/}" -c "SELECT count(*), sum(sales_amount) FROM fact_sales;"
 ```
+## Warehouse Analytics (OLAP) & SCD Type 2 (`scripts/analyse.py`)
+
+### OLAP Operations on the Star Schema
+- **Roll-up (Sales by Month):** Aggregates `fact_sales.sales_amount` across `dim_date` (`October`: KES 1,473,355; `November`: KES 1,462,815; `December`: KES 1,458,860), showing steady monthly revenue around KES 1.46M–1.47M.
+- **Cross-tab / Pivot (Category by Month):** Pivots revenue across product categories and Q4 months (`Dairy` peaks in November at KES 346,065 and dips in December to KES 276,770).
+- **Drill-down (Beverages in December by Product):** Breaks down a category and month into individual products (`Tea Leaves 250g` leads with KES 53,400 across 445 units).
+- **Slice (Thika Branch by Category):** Filters to a single dimension member (`branch_name = 'Thika'`) and groups by category (`Grocery` leads at KES 533,270).
+- **Dice (Multi-Dimensional Filter):** Filters across multiple dimensions simultaneously (`Dairy` and `Bakery` in `Nairobi CBD` and `Mombasa` across `November` and `December`).
+- **Loyalty vs. Walk-in Baskets:** Compares `customer_key = 0` (`Walk-in / unknown`: 3,125 baskets, KES 909 avg basket) against loyalty members (1,652 baskets, KES 942 avg basket).
+
+### Slowly Changing Dimension (Type 2)
+When a customer's attribute changes over time (for example, `C0001` upgrading from `Silver` to `Gold` on `2025-12-01`):
+1. The active row (`is_current = 1`) is closed by setting `valid_to = '2025-11-30'` and `is_current = 0`.
+2. A new row is inserted with a new surrogate `customer_key`, `tier = 'Gold'`, `valid_from = '2025-12-01'`, `valid_to = '9999-12-31'`, and `is_current = 1`.
+3. Historical sales remain linked to the earlier `customer_key` while new sales reference the updated key.
+
+### Running Analysis
+```bash
+export DATABASE_URL="postgresql+psycopg2://postgres:your_password@localhost:5432/savanna_dw"
+python3 scripts/analyse.py
+```
